@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: BUSL-1.1
 pragma solidity ^0.8.28;
 
 import { VerifySignature_Unit_Test, MockEmissaryForVerify, MockSmartSessionEmissaryForVerify, Mock1271AccountForVerify, MockTheCompactForVerify } from "test/unit/executor/VerifySignature/VerifySignature.t.sol";
